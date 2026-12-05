@@ -1,0 +1,20 @@
+{
+  "name": "planetary_computer",
+  "package": "planetary-computer",
+  "version": "1.0.0",
+  "title": "مكتبة planetary_computer — مكتبة planetary_computer للغة APL للغة APL",
+  "description": "مكتبة planetary_computer للغة APL. كلمات عربية للغة APL تلف حزمة planetary_computer.",
+  "entry": "planetary_computer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "planetary-computer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "planetary_computer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-planetary_computer"
+}
